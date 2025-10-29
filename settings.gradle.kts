@@ -13,4 +13,4 @@ dependencyResolutionManagement {
   }
 }
 rootProject.name = "gst-filing-app"
-include(":app")
+include(":app", ":domain", ":data", ":presentation", ":di", ":services", ":utils")

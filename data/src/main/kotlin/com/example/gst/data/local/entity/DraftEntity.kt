@@ -1,0 +1,10 @@
+﻿package com.example.gst.data.local.entity
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+@Entity(tableName = "drafts")
+data class DraftEntity(
+  @PrimaryKey val id: String,
+  val gstin: String,
+  val period: String,
+  val status: String
+)

@@ -18,6 +18,8 @@ android {
   composeOptions { kotlinCompilerExtensionVersion = "1.5.14" }
 }
 dependencies {
+  implementation(project(":presentation"))
+  implementation(project(":di"))
   implementation(platform(libs.compose.bom))
   implementation(libs.activity.compose)
   implementation(libs.compose.ui)

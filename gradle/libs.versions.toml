@@ -1,0 +1,15 @@
+﻿[versions]
+kotlin = "1.9.24"
+agp = "8.6.0"
+compose-bom = "2024.10.00"
+hilt = "2.51.1"
+
+[libraries]
+activity-compose = "androidx.activity:activity-compose:1.9.3"
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }
